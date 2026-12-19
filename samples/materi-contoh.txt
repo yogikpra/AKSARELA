@@ -1,0 +1,5 @@
+Materi simulasi AKSARELA
+Statistik Ekonomi — Ukuran Pemusatan Data
+Rata-rata diperoleh dengan menjumlahkan seluruh nilai dan membaginya dengan jumlah data.
+Median adalah nilai tengah setelah data diurutkan.
+Modus adalah nilai yang paling sering muncul.

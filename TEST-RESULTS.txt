@@ -1,0 +1,17 @@
+PASS final logo, hero, role-specific notices, lecturer name and student profile
+PASS render all menus and reader for all roles; competition mark; student label; staff absence of audio controls, assistant, accessibility & haptic; profile replacement; staff speech/vibration guard (DOM stub)
+PASS 48 materials across 6 courses
+PASS no-input assistance request and duplicate prevention
+PASS fixed student audio, title/number/body/icon speech, two-tap, keyboard activation, staff single-tap, native control first-tap guard (DOM stub)
+PASS all six haptic pattern requests with stub
+PASS segmented reader position and resume state
+PASS priority → match → adapt → revision → re-adapt → verify → reader
+PASS role guard priority
+PASS reset; priority score M01=88
+PASS original reference asset unchanged: aksarela-logo.webp 2048x2048
+PASS original reference asset unchanged: aksarela-hero.webp 2048x1536
+PASS original reference asset unchanged: aksarela-notice-student.webp 2048x264
+PASS original reference asset unchanged: aksarela-notice-staff.webp 2048x256
+
+PASS JavaScript syntax (app.js and seed.js).
+LIMITATIONS: DOM and speech/vibration stubs only. Local Chromium executable is unavailable; visual appearance has not been screenshot-tested, and physical voice, vibration, native screen readers and mobile touch behavior require testing on actual devices.
